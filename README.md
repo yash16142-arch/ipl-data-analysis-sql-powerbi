@@ -30,4 +30,4 @@ The SQL script (`sql/ipl_exploratory_analysis.sql`) validates KPIs across season
 * **Data Visualization & DAX:** Microsoft Power BI Desktop
 ---
 Author:-P Yashwanth Reddy
-Linkedin:- 
+   Linkedin:- www.linkedin.com/in/p-yashwanth-reddy-12a283291
